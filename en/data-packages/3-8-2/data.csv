@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2005,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",GABONESE SURVEY FOR THE MONITORING AND EVALUATION OF POVERTY 2017 EGEP II 2017- World Bank SSAPOV serie,SH_XPD_EARN10,266,PT,2024-12-03T00:00:00,2017,5.67
+2017,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",GABONESE SURVEY FOR THE MONITORING AND EVALUATION OF POVERTY 2017 EGEP II 2017- World Bank SSAPOV serie,SH_XPD_EARN10,266,PT,2024-12-03T00:00:00,2017,3.83
+2005,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",GABONESE SURVEY FOR THE MONITORING AND EVALUATION OF POVERTY 2017 EGEP II 2017- World Bank SSAPOV serie,SH_XPD_EARN25,266,PT,2024-12-03T00:00:00,2017,0.22
+2017,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",GABONESE SURVEY FOR THE MONITORING AND EVALUATION OF POVERTY 2017 EGEP II 2017- World Bank SSAPOV serie,SH_XPD_EARN25,266,PT,2024-12-03T00:00:00,2017,0.72

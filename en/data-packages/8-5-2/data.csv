@@ -1,0 +1,13 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2005,A,0,LFS - National Employment and Unemployment Survey,SL_TLF_UEM,266,None,Y_GE15,PT,2025-03-15T00:00:00,2010,16.91
+2010,A,0,LFS - National Employment and Unemployment Survey,SL_TLF_UEM,266,None,Y_GE15,PT,2025-03-15T00:00:00,2010,20.39
+2010,A,0,LFS - National Employment and Unemployment Survey,SL_TLF_UEM,266,None,Y_GE25,PT,2025-03-15T00:00:00,2010,18.16
+2010,A,0,LFS - National Employment and Unemployment Survey,SL_TLF_UEM,266,None,Y15T24,PT,2025-03-15T00:00:00,2010,35.7
+2005,A,0,LFS - National Employment and Unemployment Survey,SL_TLF_UEM,266,F,Y_GE15,PT,2025-03-15T00:00:00,2010,22.37
+2010,A,0,LFS - National Employment and Unemployment Survey,SL_TLF_UEM,266,F,Y_GE15,PT,2025-03-15T00:00:00,2010,28.52
+2010,A,0,LFS - National Employment and Unemployment Survey,SL_TLF_UEM,266,F,Y_GE25,PT,2025-03-15T00:00:00,2010,26.41
+2010,A,0,LFS - National Employment and Unemployment Survey,SL_TLF_UEM,266,F,Y15T24,PT,2025-03-15T00:00:00,2010,41.9
+2005,A,0,LFS - National Employment and Unemployment Survey,SL_TLF_UEM,266,M,Y_GE15,PT,2025-03-15T00:00:00,2010,12.5
+2010,A,0,LFS - National Employment and Unemployment Survey,SL_TLF_UEM,266,M,Y_GE15,PT,2025-03-15T00:00:00,2010,14.42
+2010,A,0,LFS - National Employment and Unemployment Survey,SL_TLF_UEM,266,M,Y_GE25,PT,2025-03-15T00:00:00,2010,12.22
+2010,A,0,LFS - National Employment and Unemployment Survey,SL_TLF_UEM,266,M,Y15T24,PT,2025-03-15T00:00:00,2010,30.55

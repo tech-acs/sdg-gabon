@@ -1,0 +1,15 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,"Ministère des Eaux, des Forêts, de la Mer et de l’Environnement, chargé du Plan Climat et du Plan d’Affectation des Terres",SG_HAZ_CMRBASEL,266,PT,2025-03-21T00:00:00,2020-2024,17.0
+2020,A,0,"Ministère des Eaux, des Forêts, de la Mer et de l’Environnement, chargé du Plan Climat et du Plan d’Affectation des Terres",SG_HAZ_CMRBASEL,266,PT,2025-03-21T00:00:00,2020-2024,20.0
+2025,A,0,"Ministère des Eaux, des Forêts, de la Mer et de l’Environnement, chargé du Plan Climat et du Plan d’Affectation des Terres",SG_HAZ_CMRBASEL,266,PT,2025-03-21T00:00:00,2020-2024,40.0
+2020,A,0,"Ministere des eaux, des forets, de la mer, de l'environnement, charge du plan climat, des objectifs de developpement durable et du plan d'affectation des terres",SG_HAZ_CMRMNMT,266,PT,2025-03-25T00:00:00,2020-2024,33.33
+2025,A,0,"Ministere des eaux, des forets, de la mer, de l'environnement, charge du plan climat, des objectifs de developpement durable et du plan d'affectation des terres",SG_HAZ_CMRMNMT,266,PT,2025-03-25T00:00:00,2020-2024,66.67
+2015,A,0,Ministère en charge de l'Environnement,SG_HAZ_CMRMNTRL,266,PT,2025-03-21T00:00:00,2020-2024,100.0
+2020,A,0,Ministère en charge de l'Environnement,SG_HAZ_CMRMNTRL,266,PT,2025-03-21T00:00:00,2020-2024,100.0
+2025,A,0,Ministère en charge de l'Environnement,SG_HAZ_CMRMNTRL,266,PT,2025-03-21T00:00:00,2020-2024,100.0
+2015,A,0,"Ministère des Eaux, des Forêts, de la Mer et de l’Environnement, chargé du Plan Climat et du Plan d’Affectation des Terres",SG_HAZ_CMRROTDAM,266,PT,2025-03-21T00:00:00,2020-2024,18.0
+2020,A,0,"Ministère des Eaux, des Forêts, de la Mer et de l’Environnement, chargé du Plan Climat et du Plan d’Affectation des Terres",SG_HAZ_CMRROTDAM,266,PT,2025-03-21T00:00:00,2020-2024,76.0
+2025,A,0,"Ministère des Eaux, des Forêts, de la Mer et de l’Environnement, chargé du Plan Climat et du Plan d’Affectation des Terres",SG_HAZ_CMRROTDAM,266,PT,2025-03-21T00:00:00,2020-2024,85.25
+2015,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,266,PT,2025-03-21T00:00:00,2020-2024,50.0
+2020,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,266,PT,2025-03-21T00:00:00,2020-2024,25.0
+2025,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,266,PT,2025-03-21T00:00:00,2020-2024,40.0
